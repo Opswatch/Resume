@@ -4,9 +4,15 @@
 > [Hugo@userops.me](Hugo@userops.me)  
 > Git: https://github.com/Opswatch
 
+> https://ca.linkedin.com/in/londonhugopinheiro
+
+> https://kintacollective.co/
+
+> Canada based and remote.
+
 ## Professional Summary
 
-Experienced Site Reliability Engineer with a strong background in DevOps, cloud technologies, and infrastructure automation. Skilled in Kubernetes, AWS, CI/CD pipelines, and infrastructure as code. Proven track record of improving system reliability, implementing efficient workflows, and driving technological advancements in fast-paced environments.
+Experienced Site Reliability Engineer with a strong background in DevOps, cloud technologies, and infrastructure automation. Skilled in Kubernetes, AWS, CI/CD pipelines, and infrastructure as code. Proven track record of improving system reliability, implementing efficient workflows, and driving technological advancements in fast-paced environments. Currently working on a personal agent microcloud, focusing on edge compute, you can find my projects at https://kintacollective.co/ 
 
 ## Core Competencies
 
@@ -49,7 +55,7 @@ Scripting: Bash, PowerShell, Go
 ## Modern Campus | Devops Engineer
 August 2025 - Current
 
-Created architecture and infrastructure as code for EKS clusters to modernize existing app infrastructure.
+Created architecture and infrastructure as code for multiple EKS clusters to modernize existing app infrastructure for two teams.
 
 Created several gitlab pipelines to automate the creation and day two updates of eks clusters allowing for selfservice. 
 
@@ -58,9 +64,11 @@ Created several ansible playbooks to automate daily team operation tasks elimina
 ## NinjaCat | Site Reliability Engineer
 December 2020 - July 2025
 
+Architected and built three eks clusters using terraform with around 10 nodes each for new microservices. 
+
 Spearheaded the development of a custom Go CLI tool for managing local and remote infrastructure, significantly improving operational efficiency.
 
-Orchestrated Kubernetes cluster upgrades from v0.14 to v0.31 using a custom-built framework, ensuring minimal downtime and optimal performance.
+Orchestrated Kubernetes cluster upgrades from v1.14 to v1.31 using a custom-built framework, ensuring minimal downtime and optimal performance.
 
 Designed and implemented a local development framework utilizing k3d, vCluster, Cilium, and ArgoCD, enabling rapid testing and proof-of-concept work.
 
@@ -114,10 +122,6 @@ Teletech | Level 3 Helpdesk Technician (January 2005 - 2008)
 Diploma: Network Administrator | Trios College 
 
 High School Diploma | St. Mary's Catholic Secondary School 
-
-## Professional Development
-
-Continuously expanding knowledge in cloud technologies, containerization, and DevOps practices through self-directed learning and hands-on project work.
 
 > Hugo Pinheiro -- [Hugo@userops.me](hugo@userops.me) 
 
